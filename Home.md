@@ -4,7 +4,7 @@ trac-admin my-trac initenv
 git submodule add https://github.com/hilbix/tracinfosnippetplugin.git
 ( cd tracinfosnippetplugin && python3 setup.py bdist_egg )
 
-ln -s tracinfosnippetplugin/dist/*.egg my-trac/plugins/
+ln -s --relative tracinfosnippetplugin/dist/*.egg my-trac/plugins/
 ```
 
 in `my-trac/conf/trac.ini` add:
